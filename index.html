@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Yves Waliuzi — Software Engineering student building useful, reliable digital products.">
+  <meta name="theme-color" content="#f7f9fc">
+  <title>Yves Waliuzi — Software Engineer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="top-progress" id="progress"></div>
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="brand" href="#home" aria-label="Yves Waliuzi home"><span class="brand-mark">YW</span><span>YVES<span class="brand-dot">.</span></span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false"><span></span><span></span></button>
+      <div class="nav-links" id="navLinks">
+        <a href="#about" data-i18n="navAbout">About</a>
+        <a href="#skills" data-i18n="navSkills">Skills</a>
+        <a href="#projects" data-i18n="navProjects">Projects</a>
+        <a href="#journey" data-i18n="navJourney">Journey</a>
+        <a href="#contact" data-i18n="navContact">Contact</a>
+        <button class="lang-switch" id="langSwitch" aria-label="Switch language">FR</button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero container" id="home">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="status-dot"></span><span data-i18n="availability">OPEN TO INTERNSHIP OPPORTUNITIES</span></div>
+        <p class="hero-kicker" data-i18n="heroKicker">HELLO, I'M</p>
+        <h1>Yves<br><span>Waliuzi.</span></h1>
+        <h2 data-i18n="heroRole">Software Engineering Student <span class="muted">&amp; Developer</span></h2>
+        <p class="hero-intro" data-i18n="heroIntro">I build thoughtful digital experiences and practical software solutions — combining clean interfaces, solid logic and a continuous learning mindset.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#projects"><span data-i18n="viewWork">Explore my work</span><span aria-hidden="true">↗</span></a>
+          <a class="text-link" href="#contact"><span data-i18n="getInTouch">Get in touch</span><span aria-hidden="true">→</span></a>
+        </div>
+        <div class="hero-meta"><span>BASED IN <strong>BURUNDI</strong></span><span class="meta-line"></span><span data-i18n="focus">FOCUSED ON BUILDING & LEARNING</span></div>
+      </div>
+      <div class="hero-visual" aria-label="Abstract software development illustration">
+        <div class="visual-orbit orbit-one"></div><div class="visual-orbit orbit-two"></div>
+        <div class="visual-glow"></div>
+        <div class="code-window">
+          <div class="window-bar"><div class="window-dots"><i></i><i></i><i></i></div><span>developer.js</span><span class="window-lock">⌘</span></div>
+          <div class="code-content">
+            <div><span class="line-no">01</span><span class="code-purple">const</span> developer = {</div>
+            <div class="indent"><span class="line-no">02</span>name: <span class="code-green">'Yves Waliuzi'</span>,</div>
+            <div class="indent"><span class="line-no">03</span>field: <span class="code-green">'Software Engineering'</span>,</div>
+            <div class="indent"><span class="line-no">04</span>mindset: <span class="code-green">'Always learning'</span>,</div>
+            <div class="indent"><span class="line-no">05</span>build: <span class="code-blue">'With purpose'</span></div>
+            <div><span class="line-no">06</span>};</div>
+            <div class="code-spacer"></div>
+            <div><span class="line-no">07</span><span class="code-purple">while</span> (curious) {</div>
+            <div class="indent"><span class="line-no">08</span>learn(); <span class="code-comment">// improve every day</span></div>
+            <div><span class="line-no">09</span>}</div>
+            <div class="cursor-line"><span class="line-no">10</span><span class="cursor"></span></div>
+          </div>
+        </div>
+        <div class="floating-chip chip-top"><span class="chip-icon">✳</span> <span data-i18n="chipBuild">Build with purpose</span></div>
+        <div class="floating-chip chip-bottom"><span class="chip-icon blue">⌘</span> <span>HTML · CSS · Java · SQL</span></div>
+        <div class="visual-caption">DESIGN <span>×</span> ENGINEERING <span>×</span> IMPACT</div>
+      </div>
+      <a class="scroll-cue" href="#about"><span></span><span data-i18n="scroll">SCROLL TO EXPLORE</span></a>
+    </section>
+
+    <section class="section section-soft" id="about">
+      <div class="container">
+        <div class="section-heading"><p class="section-index">01 / <span data-i18n="aboutIndex">PROFILE</span></p><h2 data-i18n="aboutTitle">Curiosity turned<br><em>into creation.</em></h2></div>
+        <div class="about-grid">
+          <div class="about-lead"><p data-i18n="aboutLead">I am a Software Engineering student at BIU, currently pursuing my second year of studies. I enjoy understanding how technology works and turning ideas into useful digital solutions.</p></div>
+          <div class="about-detail"><p data-i18n="aboutDetail">My learning journey combines web development, programming, database design and software modelling. I value clear problem-solving, maintainable code and the discipline of improving through real projects.</p><p data-i18n="aboutDetail2">I am looking to grow through practical experience, collaborative projects and opportunities to contribute to meaningful technology.</p><a class="underlined-link" href="#contact"><span data-i18n="aboutCta">Let's build something useful</span> ↗</a></div>
+        </div>
+        <div class="stats-row">
+          <div class="stat"><strong>02</strong><span data-i18n="statYear">Year of study</span></div>
+          <div class="stat"><strong>BIU</strong><span data-i18n="statSchool">University</span></div>
+          <div class="stat"><strong>01</strong><span data-i18n="statMindset">Mindset: keep learning</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="section-heading"><p class="section-index">02 / <span data-i18n="skillsIndex">CAPABILITIES</span></p><h2 data-i18n="skillsTitle">Tools I use to<br><em>make things work.</em></h2><p class="heading-note" data-i18n="skillsNote">A growing toolkit built through coursework and hands-on projects.</p></div>
+        <div class="skills-grid">
+          <article class="skill-card"><div class="skill-number">01</div><div class="skill-icon">⌘</div><h3 data-i18n="skillWeb">Web development</h3><p data-i18n="skillWebDesc">Building responsive interfaces and structured websites.</p><div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div></article>
+          <article class="skill-card"><div class="skill-number">02</div><div class="skill-icon">⌁</div><h3 data-i18n="skillProgramming">Programming</h3><p data-i18n="skillProgrammingDesc">Writing program logic, exploring problem-solving and building practical applications.</p><div class="tags"><span>Python</span></div></article>
+          <article class="skill-card"><div class="skill-number">03</div><div class="skill-icon">▤</div><h3 data-i18n="skillData">Databases</h3><p data-i18n="skillDataDesc">Designing relational data models and writing queries to manage information.</p><div class="tags"><span>SQL</span><span>MySQL</span></div></article>
+          <article class="skill-card"><div class="skill-number">04</div><div class="skill-icon">◈</div><h3 data-i18n="skillTools">Tools & workflow</h3><p data-i18n="skillToolsDesc">Using development tools to build, test and manage projects.</p><div class="tags"><span>Git</span><span>GitHub</span><span>VS Code</span><span>IntelliJ IDEA</span></div></article>
+        </div>
+        <p class="skills-footnote" data-i18n="skillsFootnote">Skills shown reflect my current learning and project experience; I continue to develop them through practice.</p>
+      </div>
+    </section>
+
+    <section class="section section-soft" id="projects">
+      <div class="container">
+        <div class="section-heading"><p class="section-index">03 / <span data-i18n="projectsIndex">SELECTED WORK</span></p><h2 data-i18n="projectsTitle">Ideas becoming<br><em>real projects.</em></h2><p class="heading-note" data-i18n="projectsNote">A selection of academic and personal work. Each project is an opportunity to learn by building.</p></div>
+        <div class="projects-list">
+          <article class="project-card">
+            <div class="project-visual project-auto"><div class="mock-browser"><div class="mock-top"><i></i><i></i><i></i><span>autoecole-biu</span></div><div class="mock-layout"><div class="mock-sidebar"><b></b><i></i><i></i><i></i></div><div class="mock-main"><div class="mock-title"></div><div class="mock-subtitle"></div><div class="mock-cards"><i></i><i></i><i></i></div><div class="mock-table"><i></i><i></i><i></i><i></i></div></div></div></div><span class="visual-label">WEB APP / DATABASE</span></div>
+            <div class="project-info"><div class="project-topline"><span>01 — ACADEMIC PROJECT</span><span class="project-status" data-i18n="inProgress">IN DEVELOPMENT</span></div><h3>Auto-École BIU</h3><p data-i18n="autoDesc">A driving-school management platform concept focused on organizing students, instructors, vehicles, registrations and lessons through a database-driven dashboard.</p><div class="project-tags"><span>HTML / CSS</span><span>PHP</span><span>MySQL</span><span>Dashboard</span></div><a class="project-link" href="https://github.com/yveswaliuzi52-oss/BIU-BST-12-134-2024" target="_blank" rel="noopener noreferrer"><span data-i18n="viewGithub">View on GitHub</span> ↗</a></div>
+          </article>
+          <article class="project-card project-reverse">
+            <div class="project-visual project-java"><div class="java-window"><div class="java-top"><span>◉</span> University Management</div><div class="java-form"><b data-i18n="javaMockTitle">Student management</b><div class="java-fields"><i></i><i></i></div><div class="java-button"></div><div class="java-grid"><i></i><i></i><i></i><i></i><i></i><i></i></div></div></div><span class="visual-label">DESKTOP APP / MVC</span></div>
+            <div class="project-info"><div class="project-topline"><span>02 — COURSEWORK</span><span class="project-status" data-i18n="learning">LEARNING PROJECT</span></div><h3>Java Desktop Applications</h3><p data-i18n="javaDesc">Coursework exploring desktop application structure with Java Swing, MVC organization, database connectivity and CRUD operations.</p><div class="project-tags"><span>Java</span><span>Swing</span><span>MVC</span><span>SQL</span></div><span class="project-link project-no-link" data-i18n="projectInProgress">Project details available on request</span></div>
+          </article>
+        </div>
+        <div class="personal-projects">
+          <div class="personal-projects-heading">
+            <div><span class="project-topline" data-i18n="personalProjectsEyebrow">YOUR PROJECTS</span><h3 data-i18n="personalProjectsTitle">Add your own websites & applications</h3></div>
+            <p data-i18n="personalProjectsIntro">Use these editable cards to showcase projects you have already built. Replace the sample text and paste each live website or application link.</p>
+          </div>
+          <div class="editable-project-grid">
+            <article class="editable-project">
+              <span class="editable-project-number">01</span><span class="editable-project-type" data-i18n="projectSlotType">WEBSITE / WEB APP</span>
+              <h4 data-i18n="projectSlotOne">Your project name</h4>
+              <p data-i18n="projectSlotDesc">Write a short description of what your website or application does, the problem it solves and the technologies you used.</p>
+              <a class="project-link edit-link" href="#" data-edit-link="1" target="_blank" rel="noopener noreferrer"><span data-i18n="addProjectLink">ADD YOUR PROJECT LINK</span> ↗</a>
+              <span class="edit-hint" data-i18n="editHint">To add your link, edit the href="#" in index.html.</span>
+            </article>
+            <article class="editable-project">
+              <span class="editable-project-number">02</span><span class="editable-project-type" data-i18n="projectSlotType">WEBSITE / WEB APP</span>
+              <h4 data-i18n="projectSlotTwo">Your project name</h4>
+              <p data-i18n="projectSlotDesc">Write a short description of what your website or application does, the problem it solves and the technologies you used.</p>
+              <a class="project-link edit-link" href="#" data-edit-link="2" target="_blank" rel="noopener noreferrer"><span data-i18n="addProjectLink">ADD YOUR PROJECT LINK</span> ↗</a>
+              <span class="edit-hint" data-i18n="editHint">To add your link, edit the href="#" in index.html.</span>
+            </article>
+            <article class="editable-project">
+              <span class="editable-project-number">03</span><span class="editable-project-type" data-i18n="projectSlotType">WEBSITE / WEB APP</span>
+              <h4 data-i18n="projectSlotThree">Your project name</h4>
+              <p data-i18n="projectSlotDesc">Write a short description of what your website or application does, the problem it solves and the technologies you used.</p>
+              <a class="project-link edit-link" href="#" data-edit-link="3" target="_blank" rel="noopener noreferrer"><span data-i18n="addProjectLink">ADD YOUR PROJECT LINK</span> ↗</a>
+              <span class="edit-hint" data-i18n="editHint">To add your link, edit the href="#" in index.html.</span>
+            </article>
+          </div>
+        </div>
+        <div class="more-work"><span data-i18n="moreWork">More projects and case studies will be added as they are completed.</span><a href="https://github.com/yveswaliuzi52-oss" target="_blank" rel="noopener noreferrer">GITHUB ↗</a></div>
+      </div>
+    </section>
+
+    <section class="section" id="journey">
+      <div class="container">
+        <div class="section-heading"><p class="section-index">04 / <span data-i18n="journeyIndex">EDUCATION</span></p><h2 data-i18n="journeyTitle">Building a strong<br><em>foundation.</em></h2></div>
+        <div class="timeline">
+          <div class="timeline-item"><div class="timeline-date">CURRENT</div><div class="timeline-marker"></div><div class="timeline-content"><span class="timeline-type" data-i18n="education">EDUCATION</span><h3 data-i18n="biuTitle">Burundi International University (BIU)</h3><p data-i18n="biuDesc">Software Engineering · Second-year student (Bac 2)</p><p class="timeline-note" data-i18n="biuNote">Coursework includes programming, web development, databases, software modelling and computer systems.</p></div></div>
+          <div class="timeline-item"><div class="timeline-date" data-i18n="ongoing">ONGOING</div><div class="timeline-marker"></div><div class="timeline-content"><span class="timeline-type" data-i18n="development">PROFESSIONAL DEVELOPMENT</span><h3 data-i18n="growthTitle">Continuous learning & practical projects</h3><p data-i18n="growthDesc">Strengthening technical foundations by applying concepts to academic and independent projects.</p></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact-section" id="contact">
+      <div class="container contact-inner">
+        <div><p class="section-index">05 / CONTACT</p><h2 data-i18n="contactTitle">Have a project<br>in <em>mind?</em></h2><p class="contact-copy" data-i18n="contactText">I’m open to internship opportunities, collaborations and conversations about technology. Let’s connect.</p></div>
+        <div class="contact-side"><a class="contact-email" href="https://github.com/yveswaliuzi52-oss" target="_blank" rel="noopener noreferrer">GitHub profile <span>↗</span></a><div class="contact-socials"><a href="https://github.com/yveswaliuzi52-oss" target="_blank" rel="noopener noreferrer">GITHUB ↗</a><span>BURUNDI</span><a href="#home" data-i18n="backTop">BACK TO TOP ↑</a></div><p class="contact-note" data-i18n="contactNote">For direct contact, please add your professional email address to this section before publishing.</p></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer"><div class="container footer-inner"><a class="brand" href="#home"><span class="brand-mark">YW</span><span>YVES<span class="brand-dot">.</span></span></a><p>© <span id="year"></span> Yves Waliuzi. <span data-i18n="rights">Designed with purpose.</span></p><span class="footer-location">SOFTWARE ENGINEERING · BURUNDI</span></div></footer>
+  <script src="script.js"></script>
+</body>
+</html>
